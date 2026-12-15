@@ -1,4 +1,4 @@
-const CACHE = "quiz-anatomie-d8fba93f82";
+const CACHE = "quiz-anatomie-553eced73b";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "IMAGES/oscrane.jpg"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
